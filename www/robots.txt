@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ykocaman59.github.io/ISTANBUL-SENDE-PRO/sitemap.xml
