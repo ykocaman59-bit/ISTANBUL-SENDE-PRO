@@ -5,6 +5,7 @@ on:
     branches:
       - main
       - master
+  workflow_dispatch:
 
 jobs:
   build:
@@ -56,4 +57,3 @@ jobs:
           name: istanbul-sende-apk
           # Path alanını yeni dosya adıyla güncelledik
           path: android/app/build/outputs/apk/debug/IstanbulSende.apk
-          
